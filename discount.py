@@ -1,2 +1,2 @@
 def calculate_price(price, discount):
-    return round(price * (discount / 100), 2)
+    return round(price * (1 - discount / 100), 2)
